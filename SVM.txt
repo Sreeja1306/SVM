@@ -1,0 +1,45 @@
+05-01-2026:SUPPORT VECTOR MACHINE
+
+1. Introduction to SVM
+
+2. Soft Margin and Hard Margin
+
+3. SVM Math Intuition
+
+4. Cost Function
+
+5. Support Vector Regression
+
+6. SVM Kernels
+
+7. SVM Kernels implementation
+
+8. SVM vector Classifiers
+
+
+
+cost function:2/||w||
+
+it should be min so adjust w,b alues accordingly
+
+distance between margin planes: ||w||/2  It should be max
+
+
+
+CI=7(Number of data  points between the marginal planes)
+Now the distance between the points to best fit line is called etha(I)
+
+total cost function:||w||/2+Ci sigma i=1 etha (i)
+
+Ci sigma i=1 etha(I):Hinge Loss
+
+etha(i):The sum of the distances of the misclassified points(between the margin plane) to the best fit line
+
+SVR Kernels :
+
+We have 3 types of Kernels :
+
+1. Polynomial Kernel
+2. RBF
+3. Sigmoid
+4. Linear
